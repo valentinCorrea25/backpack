@@ -1,0 +1,5 @@
+/Users/valentincorrea/Documents/c++ tests/c stardard files/backpack/build/CMakeFiles/backpack.dir
+/Users/valentincorrea/Documents/c++ tests/c stardard files/backpack/build/CMakeFiles/package.dir
+/Users/valentincorrea/Documents/c++ tests/c stardard files/backpack/build/CMakeFiles/package_source.dir
+/Users/valentincorrea/Documents/c++ tests/c stardard files/backpack/build/CMakeFiles/edit_cache.dir
+/Users/valentincorrea/Documents/c++ tests/c stardard files/backpack/build/CMakeFiles/rebuild_cache.dir
